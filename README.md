@@ -1,6 +1,7 @@
 # Housing Price Estimation in Ames Iowa
 
-Machine Learning Algorithms Final Exam Project  
+Machine Learning Algorithms 
+
 Ildar Savzikhanov and Olzhas Elshibay
 
 Can property size, location, age, rooms and amenities predict the recorded sale price of a house in Ames? The target is `SalePrice` in USD. RMSE is primary, supported by MAE and R². The project goal is to reduce mean outer-fold RMSE by at least 10% relative to predicting the training mean. The best measured procedure, the feedforward ANN, reduced it by 59.5%.
