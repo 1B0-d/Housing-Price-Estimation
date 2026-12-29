@@ -5,6 +5,8 @@ __pycache__/
 .pytest_cache/
 final_outputs/
 endterm_outputs/
+notebook_outputs/
+.ipynb_checkpoints/
 .env
 .env.*
 !.env.example

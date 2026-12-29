@@ -64,6 +64,8 @@ Execution order:
 
 ## Results
 
+The standalone notebook [Ames Housing Price Prediction: Nested CV, ANN, K-Means & PCA](ames_housing_nested_cv.ipynb) presents the complete analysis with inline plots and computed results. On Kaggle, attach the original **House Prices - Advanced Regression Techniques** competition through **Add Input**, then run all cells on CPU. The notebook reads the competition's mounted `train.csv`; no separate dataset upload or GitHub code download is needed. For local reproduction it reuses this repository's existing `train.csv`.
+
 Rounded metrics from the executable for the shared evaluation protocol. OOF metrics pool 1,168 out-of-fold predictions. Mean outer RMSE is the mean of five fold-level RMSEs. The last column is the original 292-row holdout previously inspected during the midterm.
 
 | Procedure | Outer RMSE ± SD ($) | OOF RMSE ($) | OOF MAE ($) | OOF R² | Legacy RMSE ($) |
