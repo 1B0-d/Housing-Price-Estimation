@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Housing Price Estimation — Final Exam Project.
+"""Housing Price Estimation — Project.
 Team: Ildar Savzikhanov and Olzhas Elshibay.
 
 Real Ames/Kaggle data; no synthetic records. Run:
