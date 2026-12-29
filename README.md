@@ -92,7 +92,7 @@ Two full executions completed successfully. The final comparison, fold scores, b
 
 ## Team roles and AI disclosure
 
-- **Ildar Savzikhanov** handled the data audit, EDA, feature preparation, K-Means and PCA. Speaking slides are 1–4, 7–9 and 15.
+- **Ildar Savzikhanov** handled the data audit, EDA, feature preparation, K-Means and PCA, and also contributed to supervised model tuning and the ANN. Speaking slides are 1–4, 7–9 and 15.
 - **Olzhas Elshibay** handled nested cross-validation, supervised model tuning, the ANN, metric comparison, error analysis and the proposed evaluation design. Speaking slides are 5–6 and 10–14.
 - We built on our Midterm and Endterm project. We used ChatGPT to help draft and edit the report and presentation, find relevant sources, and check the code and results.
 
@@ -100,5 +100,5 @@ Two full executions completed successfully. The final comparison, fold scores, b
 
 | Member | Technical contribution | Evidence in the executable and its outputs |
 |---|---|---|
-| Ildar Savzikhanov | Data audit, EDA, preparation, K-Means and PCA | housing_price_final.py: load_data, make_preprocessor, cluster_and_pca; data_audit.json; plots 01–04 and 09–12; results/cluster_profiles.csv; results/pca_variance.csv |
+| Ildar Savzikhanov | Data audit, EDA, preparation, K-Means, PCA, supervised tuning and ANN | housing_price_final.py: load_data, make_preprocessor, cluster_and_pca, make_procedures, TabularANN; data_audit.json; plots 01–04 and 09–12; results/cluster_profiles.csv; results/pca_variance.csv; ANN histories |
 | Olzhas Elshibay | Nested CV, supervised tuning, ANN, metrics and error analysis | housing_price_final.py: predictive_workflow, make_procedures, TabularANN; results/outer_fold_metrics.csv; results/final_comparison.csv; ANN histories; results/largest_oof_errors.csv |
